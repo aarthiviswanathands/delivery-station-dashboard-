@@ -51,9 +51,9 @@ Excel formulas, pivot tables, pivot charts, KPI design, dashboard layout, data a
 3. Right-click the pivot tables and choose **Refresh** after editing `RAW DATA`.
 
 ## Screenshots
-
-![Dashboard](screenshots/dashboard.png)
-
+![Dashboard 1](screenshots/dashboard-1.png)
+![Dashboard 2](screenshots/dashboard-2.png)
+![Dashboard 3](screenshots/dashboard-3.png)
 ## Data note
 
 The data is sample/practice data created for portfolio purposes and does not come from a real company.
