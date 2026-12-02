@@ -52,11 +52,7 @@ Excel formulas, pivot tables, pivot charts, KPI design, dashboard layout, data a
 
 ## Screenshots
 
-Add dashboard screenshots to the `screenshots/` folder and link them here:
-
-```md
 ![Dashboard](screenshots/dashboard.png)
-```
 
 ## Data note
 
