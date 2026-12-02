@@ -51,9 +51,9 @@ Excel formulas, pivot tables, pivot charts, KPI design, dashboard layout, data a
 3. Right-click the pivot tables and choose **Refresh** after editing `RAW DATA`.
 
 ## Screenshots
-![Monthly Delivery](screenshots/monthly-delivery.png)
-![Shift-wise Delays](screenshots/shift-wise.png)
-![Team-wise Performance](screenshots/team-wise.png)
+![Monthly Delivery](monthly-delivery.png)
+![Shift-wise Delays](shift-wise.png)
+![Team-wise Performance](team-wise.png)
 ## Data note
 
 The data is sample/practice data created for portfolio purposes and does not come from a real company.
